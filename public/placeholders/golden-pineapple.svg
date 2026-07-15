@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="golden pineapple craft placeholder">
+  <rect width="1200" height="900" fill="#F6EFE2"/>
+  <path d="M600 90c-28 102-88 122-170 74 60 86 34 142-68 164 104 25 152 96 144 213h188c-8-117 40-188 144-213-102-22-128-78-68-164-82 48-142 28-170-74z" fill="#334225"/>
+  <ellipse cx="600" cy="560" rx="255" ry="300" fill="#C99B42"/>
+  <path d="M400 398c115 80 285 82 400 0M360 515c150 90 330 92 480 0M385 642c132 72 298 72 430 0" fill="none" stroke="#8F1D1D" stroke-width="12"/>
+  <path d="M445 330c35 190 35 300 0 458M535 282c35 210 35 350 0 560M625 282c35 210 35 350 0 560M715 330c35 190 35 300 0 458" fill="none" stroke="#F6EFE2" stroke-opacity=".7" stroke-width="9"/>
+</svg>

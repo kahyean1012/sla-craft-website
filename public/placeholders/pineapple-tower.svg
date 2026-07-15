@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="pineapple tower paper craft placeholder">
+  <rect width="1200" height="900" fill="#FBF7EF"/>
+  <path d="M600 110l70 120h-140z" fill="#2F3A24"/>
+  <path d="M535 210l-85-105 130 48 20-88 28 88 132-48-86 105z" fill="#40512C"/>
+  <g fill="#C99B42" stroke="#8F1D1D" stroke-width="8">
+    <path d="M515 250h170l55 110H460z"/>
+    <path d="M445 365h310l65 125H380z"/>
+    <path d="M370 500h460l78 150H292z"/>
+    <path d="M285 665h630l72 110H213z"/>
+  </g>
+  <g stroke="#F6EFE2" stroke-width="8" opacity=".8">
+    <path d="M485 325h230M425 445h350M348 590h505M280 725h640"/>
+    <path d="M525 260l-45 95M600 250v505M675 260l45 95"/>
+  </g>
+</svg>
