@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="golden pig craft placeholder">
+  <rect width="1200" height="900" fill="#F6EFE2"/>
+  <ellipse cx="600" cy="535" rx="310" ry="215" fill="#C99B42"/>
+  <circle cx="355" cy="485" r="98" fill="#C99B42"/>
+  <path d="M290 395l-32-88 98 42zM690 340l72-80 32 108z" fill="#8F1D1D"/>
+  <circle cx="330" cy="475" r="12" fill="#19130F"/>
+  <ellipse cx="250" cy="520" rx="58" ry="42" fill="#F6EFE2"/>
+  <path d="M236 520h28M650 660h120M472 660h120" stroke="#8F1D1D" stroke-width="18" stroke-linecap="round"/>
+  <path d="M850 500c80-40 110 56 38 86" fill="none" stroke="#8F1D1D" stroke-width="20" stroke-linecap="round"/>
+</svg>

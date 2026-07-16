@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="six blessing craft placeholder">
+  <rect width="1200" height="900" fill="#F6EFE2"/>
+  <g transform="translate(270 180)">
+    <g fill="#C99B42" stroke="#8F1D1D" stroke-width="10">
+      <circle cx="110" cy="110" r="82"/>
+      <circle cx="330" cy="110" r="82"/>
+      <circle cx="550" cy="110" r="82"/>
+      <circle cx="110" cy="350" r="82"/>
+      <circle cx="330" cy="350" r="82"/>
+      <circle cx="550" cy="350" r="82"/>
+    </g>
+    <g fill="#8F1D1D" font-family="serif" font-size="60" font-weight="700" text-anchor="middle">
+      <text x="110" y="132">顺</text><text x="330" y="132">福</text><text x="550" y="132">财</text>
+      <text x="110" y="372">安</text><text x="330" y="372">旺</text><text x="550" y="372">吉</text>
+    </g>
+  </g>
+</svg>

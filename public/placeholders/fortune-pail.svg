@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="fortune pail craft placeholder">
+  <rect width="1200" height="900" fill="#FBF7EF"/>
+  <circle cx="600" cy="330" r="160" fill="#C99B42"/>
+  <path d="M500 345h200M600 230v210M535 285c40 35 90 35 130 0" stroke="#8F1D1D" stroke-width="18" stroke-linecap="round"/>
+  <path d="M355 435h490l-72 330H427z" fill="#8F1D1D"/>
+  <path d="M390 435h420v85H390z" fill="#C99B42"/>
+  <path d="M470 565h260v88H470z" fill="#F6EFE2"/>
+  <text x="600" y="625" text-anchor="middle" font-family="serif" font-size="54" font-weight="700" fill="#8F1D1D">福</text>
+  <path d="M460 740h280" stroke="#C99B42" stroke-width="18" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="golden gourd craft placeholder">
+  <rect width="1200" height="900" fill="#FBF7EF"/>
+  <path d="M600 120c-58 70-36 138 35 183-115 22-198 120-198 240 0 145 72 240 163 240s163-95 163-240c0-120-83-218-198-240 71-45 93-113 35-183z" fill="#C99B42"/>
+  <path d="M498 425c70 38 134 38 204 0M470 570c82 50 178 50 260 0" fill="none" stroke="#8F1D1D" stroke-width="14" stroke-linecap="round"/>
+  <path d="M600 120c-35 150-35 510 0 663M512 360c-30 108-26 250 25 395M688 360c30 108 26 250-25 395" fill="none" stroke="#F6EFE2" stroke-opacity=".7" stroke-width="10"/>
+  <text x="600" y="560" text-anchor="middle" font-family="serif" font-size="82" font-weight="700" fill="#8F1D1D">福</text>
+</svg>
