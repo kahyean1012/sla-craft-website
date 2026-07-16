@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="dragon boat paper craft placeholder">
+  <rect width="1200" height="900" fill="#F6EFE2"/>
+  <circle cx="850" cy="310" r="230" fill="#C99B42" opacity=".32"/>
+  <path d="M210 580h720c-68 96-168 144-300 144H350c-56 0-104-54-140-144z" fill="#8F1D1D"/>
+  <path d="M280 535h575l90 45H215z" fill="#C99B42"/>
+  <path d="M785 490c78-95 188-110 254-44 33 33 36 87 3 116-48 42-125 6-121-55" fill="none" stroke="#8F1D1D" stroke-width="26" stroke-linecap="round"/>
+  <path d="M935 418l55-72 25 82z" fill="#C99B42"/>
+  <path d="M410 345l125 190H285z" fill="#C99B42"/>
+  <path d="M535 358l115 177H430z" fill="#B63A2A"/>
+  <path d="M650 372l105 163H550z" fill="#C99B42"/>
+  <path d="M260 650c180 42 430 42 610 0" fill="none" stroke="#F6D98A" stroke-width="12" stroke-linecap="round"/>
+</svg>

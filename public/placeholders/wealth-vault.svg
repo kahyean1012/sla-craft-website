@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="seven star wealth vault craft placeholder">
+  <rect width="1200" height="900" fill="#FBF7EF"/>
+  <path d="M300 410h600l-70 300H370z" fill="#8F1D1D"/>
+  <path d="M350 340h500l80 92H270z" fill="#C99B42"/>
+  <path d="M455 505h290v150H455z" fill="#F6EFE2"/>
+  <text x="600" y="600" text-anchor="middle" font-family="serif" font-size="70" font-weight="700" fill="#8F1D1D">财库</text>
+  <g fill="#C99B42">
+    <circle cx="600" cy="150" r="28"/><circle cx="480" cy="210" r="22"/><circle cx="720" cy="210" r="22"/>
+    <circle cx="420" cy="300" r="18"/><circle cx="780" cy="300" r="18"/><circle cx="540" cy="300" r="18"/><circle cx="660" cy="300" r="18"/>
+  </g>
+</svg>
